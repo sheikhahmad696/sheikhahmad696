@@ -42,7 +42,7 @@
 
 ### ⚙️ Tools & Platforms
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,yarn" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm" />
 </p>
 
 ---
