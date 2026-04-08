@@ -1,16 +1,114 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sheikh Ahmad </h1>
+<h3 align="center">🚀 MERN Stack Developer | Front-End Specialist</h3>
 
-<!--
-**sheikhahmad696/sheikhahmad696** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=e8a90e&center=true&vCenter=true&width=500&lines=MERN+Stack+Developer;React+%2F+Next.js+Expert;Frontend+Engineer;Always+Learning+New+Things" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  💻 Building scalable & high-performance websites <br/>
+  🌍 Based in Pakistan 🇵🇰
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+
+- ✨ Creating bugs & fixing them since **2022**
+- 🚀 Specialized in **MERN Stack Development**
+- 📚 Currently learning **Advanced Next.js & System Design**
+- 🎯 Goal: Become a **Top 1% Full Stack Engineer**
+- 🧠 Focused on **Performance, Clean Code & UI/UX**
+- 🎲 Fun fact: *Debugging is my favorite sport 😄*
+
+---
+
+## ⚡ Tech Stack
+
+### 🎨 Frontend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,scss,js,ts,react,nextjs,redux" />
+</p>
+
+### 🛠 Backend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### 🗄 Database
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
+
+### ⚙️ Tools & Platforms
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm,yarn" />
+</p>
+
+---
+
+## 🚀 What I Build
+
+- 🔥 Full Stack MERN Applications  
+- ⚡ Scalable React & Next.js Apps  
+- 📊 Admin Dashboards & Panels  
+- 🌐 API Integrations (REST APIs)  
+- 🎯 Pixel Perfect UI/UX  
+
+---
+
+## 🧠 Skills & Concepts
+
+- 🔹 REST API Development  
+- 🔹 Authentication (JWT)  
+- 🔹 State Management (Redux, Context API)  
+- 🔹 Responsive Design (Mobile First)  
+- 🔹 Clean Code & Scalable Architecture  
+- 🔹 Performance Optimization  
+- 🔹 Component Reusability  
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+ <a href="https://www.linkedin.com/in/sheikh-ahmad804" target="">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  
+  <a href="https://x.com/ahmad_amjad_696" target="">
+    <img src="https://skillicons.dev/icons?i=twitter" />
+  </a>
+
+  <a href="mailto:muhammadahmad2005129@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+
+  <a href="https://www.instagram.com/sheikhahmad_804/" target="">
+    <img src="https://skillicons.dev/icons?i=instagram" />
+  </a>
+</p>
+
+## 👀 Profile Views
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=sheikhahmad696&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
+
+---
+
+## 💡 Developer Quote
+
+> “First, solve the problem. Then, write the code.”
+
+---
+
+## ⭐ Support
+
+If you like my work, consider giving a ⭐ to my repositories!
+
+---
+
+<p align="center">
+  🚀 Keep Learning | Keep Building | Keep Growing
+</p>
