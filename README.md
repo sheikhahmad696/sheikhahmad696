@@ -1,9 +1,11 @@
 <h1 align="center">Hi 👋, I'm Sheikh Ahmad </h1>
 <h3 align="center">🚀 Full Stack Developer | MERN Stack Specialist</h3>
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=e8a90e&center=true&vCenter=true&width=500&lines=MERN+Stack+Developer;React+%2F+Next.js+Expert;Frontend+Engineer;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=2500&color=e8a90e&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;React.js+%26+Next.js+Developer;JavaScript+%26+TypeScript;Node.js+%26+Express.js;MongoDB+%26+MySQL;Azure+Database+%26+MSAL;HTML5+%26+CSS3;Tailwind+CSS+%26+Bootstrap;SCSS+%26+Redux+Toolkit;RTK+Query+%26+REST+APIs;Azure+Active+Directory;Full+Stack+Web+Developer;Always+Learning+New+Things" alt="Typing SVG" />
 </p>
+
 
 <p align="center">
   💻 Building scalable & high-performance websites <br/>
