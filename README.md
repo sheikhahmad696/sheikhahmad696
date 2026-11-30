@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Sheikh Ahmad </h1>
-<h3 align="center">🚀 MERN Stack Developer | Front-End Specialist</h3>
+<h3 align="center">🚀 Full Stack Developer | MERN Stack Specialist</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=25&duration=3000&color=e8a90e&center=true&vCenter=true&width=500&lines=MERN+Stack+Developer;React+%2F+Next.js+Expert;Frontend+Engineer;Always+Learning+New+Things" />
